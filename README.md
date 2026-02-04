@@ -2,13 +2,13 @@
 
 **Valkyrie** is a Python-based Red Team tool designed to audit Linux systems for common privilege escalation vectors. It mimics the methodology of a manual attacker to identify misconfigurations that could allow unauthorized root access.
 
-## 🚀 Features
+##  Features
 * **SUID/SGID Hunter:** Scans system binaries for dangerous SUID bits (e.g., `nmap`, `vim`, `bash`) that allow privilege escalation (GTFOBins techniques).
 * **Cronjob Auditor:** Detects world-writable cron scripts and directories that enable persistence mechanisms.
 * **Config Hardening:** Checks SSH configurations for weak settings (e.g., Root Login enabled).
 * **Scoring Algorithm:** Assigns a security score (0-100) based on the severity of vulnerabilities found (CIS Benchmark alignment).
 
-## 🛠️ Installation & Usage
+##  Installation & Usage
 Valkyrie runs on standard Python 3 libraries. No external dependencies required.
 
 ```bash
